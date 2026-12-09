@@ -61,7 +61,7 @@ spec:
         - name: prometheus-config
           nfs:
             server: 10.60.1.15
-            path: /data/mounts/promscrape/
+            path: /data/services/victoria-metrics/promscrape
         - name: victoria-metrics-data
           nfs:
             server: 10.60.1.15
