@@ -50,8 +50,6 @@ spec:
               mountPath: /data/books
             - name: comics
               mountPath: /data/comics
-            - name: family-media
-              mountPath: /data/family-media
           startupProbe:
             httpGet:
               path: /health
@@ -80,22 +78,18 @@ spec:
         - name: movies
           nfs:
             server: 10.60.1.15
-            path: /data/mounts/movies
+            path: /data/media/movies
         - name: tv
           nfs:
             server: 10.60.1.15
-            path: /data/mounts/tv
+            path: /data/media/tv
         - name: books
           nfs:
             server: 10.60.1.15
-            path: /data/mounts/books
+            path: /data/media-books/books
         - name: comics
           nfs:
             server: 10.60.1.15
-            path: /data/mounts/comics
-        - name: family-media
-          nfs:
-            server: 10.60.1.15
-            path: /data/mounts/family-media
+            path: /data/media-books/comics
       nodeSelector:
         dedicated: nas
